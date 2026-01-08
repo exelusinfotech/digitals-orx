@@ -1,0 +1,3 @@
+- [x] Update AboutUs.tsx to replace the right side content with img2.png
+- [x] Remove abstract illustrations and gradient shapes from the right side
+- [x] Ensure the image uses brand colors and has fade-in animation

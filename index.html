@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orx Digital Marketing | Grow Your Business</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Favicon Configuration -->
+    <!-- Using a Data URI for the specific SVG logo to ensure immediate availability without external hosting -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Cpath fill='%23000000' d='M40,10 C23.43,10 10,23.43 10,40 C10,56.57 23.43,70 40,70 C56.57,70 70,56.57 70,40 C70,23.43 56.57,10 40,10 Z M40,55 C31.72,55 25,48.28 25,40 C25,31.72 31.72,25 40,25 C48.28,25 55,31.72 55,40 C55,48.28 48.28,55 40,55 Z'/%3E%3Cpath fill='%23000000' d='M85,70 L105,70 L105,40 C105,30 115,20 125,20 L125,10 C105,10 85,30 85,50 Z'/%3E%3Cpath fill='%2370D3FC' d='M135,55 L155,35 L135,15' stroke='%2370D3FC' stroke-width='15' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath fill='%230072E5' d='M175,55 L155,35 L175,15' stroke='%230072E5' stroke-width='15' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Cpath fill='%23000000' d='M40,10 C23.43,10 10,23.43 10,40 C10,56.57 23.43,70 40,70 C56.57,70 70,56.57 70,40 C70,23.43 56.57,10 40,10 Z M40,55 C31.72,55 25,48.28 25,40 C25,31.72 31.72,25 40,25 C48.28,25 55,31.72 55,40 C55,48.28 48.28,55 40,55 Z'/%3E%3Cpath fill='%23000000' d='M85,70 L105,70 L105,40 C105,30 115,20 125,20 L125,10 C105,10 85,30 85,50 Z'/%3E%3Cpath fill='%2370D3FC' d='M135,55 L155,35 L135,15' stroke='%2370D3FC' stroke-width='15' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath fill='%230072E5' d='M175,55 L155,35 L175,15' stroke='%230072E5' stroke-width='15' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              orx: {
+                black: '#000000',
+                white: '#FFFFFF',
+                blue1: '#0072E5',
+                blue2: '#2B97ED',
+                blue3: '#44ADF2',
+                blue4: '#70D3FC',
+              }
+            },
+            animation: {
+              'float': 'float 6s ease-in-out infinite',
+              'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #000000;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2B97ED;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #0072E5;
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
