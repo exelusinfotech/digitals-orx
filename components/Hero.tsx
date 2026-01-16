@@ -85,7 +85,7 @@ export const Hero: React.FC = () => {
 
         <div className="animate-fade-in-up">
           <img
-            src="11 rob.png"
+            src="/11 rob.png"
             alt="11 Rob"
             className="w-full max-w-md mx-auto slight-move"
           />

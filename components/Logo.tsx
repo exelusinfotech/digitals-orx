@@ -8,7 +8,7 @@ interface LogoProps {
 export const Logo: React.FC<LogoProps> = ({ className = "h-12" }) => {
   return (
     <img
-      src="logo orx.png"
+      src="/logo orx.png"
       alt="Orx Digital Marketing Logo"
       className={className}
     />

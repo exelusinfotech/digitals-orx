@@ -1,10 +1,9 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { MessageSquare, X, Send } from 'lucide-react';
-import { Logo } from './Logo';
 import { ChatMessage, ChatOption } from '../types';
 
 const INITIAL_OPTIONS: ChatOption[] = [
-  { id: '1', label: 'What services do you offer?', response: 'We offer Social Media Marketing, Google & Meta Ads, Web Design, and SEO.' },
+  { id: '1', label: 'What services do you offer?', response: 'We offer Social Media Marketing, Google & Meta Ads, Digital & Offline Advertising, and SEO.' },
   { id: '2', label: 'How can I contact you?', response: 'You can reach us at "orx.digitals@gmail.com" or contact us on "+91 7013092021" or fill out the form in the Book Consultation section.' },
   { id: '3', label: 'Do you offer free consultations?', response: 'Yes! We offer a free 30-minute discovery call. Use the "Book a Free Consultation" button.' },
 ];
@@ -58,7 +57,7 @@ export const ChatBot: React.FC = () => {
           <div className="bg-black p-4 border-b border-gray-800 flex justify-between items-center">
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-orx-blue1 rounded-full flex items-center justify-center">
-                 <Logo className="w-6 h-6" />
+                 <img src="/Profile pic2.jpg" alt="Orx Logo" className="w-6 h-6 rounded-full" />
               </div>
               <span className="font-bold text-white text-sm">Orx Assistant</span>
             </div>
